@@ -1,0 +1,222 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contaner{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.bg__img{
+    background-image: url(./bg___.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.nav__wrapper{
+    padding-left: 39px;
+    padding-right: 39px;
+}
+
+.frog{
+    color: white;
+    font-size: 40px;
+    font-weight: 400;
+}
+
+
+.hero__title{
+    padding-top: 198px;
+    padding-left: 250px;
+}
+
+.nav__card{
+    padding-top: 41px;
+    display: flex;
+    align-items: center;
+}
+
+.nav__ul{
+    display: flex;
+    gap: 56px;
+    color: white;
+}
+
+.nav__btn{
+    border: 0;
+    border-radius: 27px;
+    padding: 10px 30px 10px 30px;
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+
+.nav__li{
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.nav__card{
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero__time{
+    color: white;
+    width: 102px;
+    background-color: rgba(128, 128, 128, 0.295);
+    text-align: center;
+    height: 105px;
+    font-size: 30px;
+    padding-top: 15px;
+}
+
+.desc{
+    display: flex;
+    gap: 460px;
+}
+
+
+
+.hero_time{
+    display: flex;
+    gap: 35px;
+    padding-left: 250px;
+    padding-top: 50px;
+    padding-bottom: 200px;
+}
+
+.gfce{
+    color: white;
+    padding-bottom: 45px;
+}
+
+.geforce__info{
+    padding-top: 260px;
+}
+
+.geforce{
+    background-color: black;
+}
+
+.gfc{
+    color: white;
+}
+
+.geforce__img{
+    width: 200px;
+    padding-left: 220px;
+    padding-top: 200px;
+}
+
+.now{
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.laptop{
+    padding-left: 140px;
+}
+
+.logo__img{
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+
+.partners__logos{
+    padding-left: 110px;
+}
+
+.msi{
+    background-color: black;
+}
+
+.msi__logo{
+    display: flex;
+    font-size: 38px;
+    font-weight: 700;
+    padding-left: 100px;
+}
+
+.profession__info{
+    display: flex;
+    justify-content: center;
+    gap: 180px;
+}
+
+.profson{
+    color: white;
+}
+
+.profsson{
+    color: white;
+    padding-bottom: 14px;
+}
+
+.money{
+    background-color: black;
+}
+
+.money__logo{
+    display: flex;
+    gap: 15px;
+    padding-top: 59px;
+    padding-left: 99px;
+}
+
+.money__title{
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 20px;
+    padding-left: 5px;
+    padding-bottom: 12px;
+}
+
+.money__desc{
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.video{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.money__btn{
+    border: 1 solid rgb(215, 40, 40);
+    border-radius: 50px;
+    padding: 10px 30px 10px 30px;
+    margin-left: 25px;
+    margin-top: 17px;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+
+.money__img{
+    padding-left: 160px;
+    padding-top: 113px;
+}
+
+.money__info{
+    color: white;
+    padding-top: 65px;
+    font-size: 48px;
+    font-weight: 700;
+}
